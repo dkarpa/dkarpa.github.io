@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-18'
+  last_updated: '2026-11-27'
 papers:
   G24AjDUAAAAJ:8k81kl-MbHgC:
     citations: 3
@@ -13,6 +13,10 @@ papers:
     citations: 4
     title: Authoritarian surveillance, innovation and growth
     year: '2023'
+  G24AjDUAAAAJ:TFP_iSt0sucC:
+    citations: 0
+    title: "\u201CSorry, None of Our Business\u201D: Grievances and Support for Defending Ukraine"
+    year: '2026'
   G24AjDUAAAAJ:_FxGoFyzp5QC:
     citations: 1
     title: Language Affinity, Russian Media and Sanctions Evasion
@@ -20,6 +24,10 @@ papers:
   G24AjDUAAAAJ:bEWYMUwI8FkC:
     citations: 1
     title: "Speaking the Aggressor\u2019s Language: Identity and Sanctions Evasion"
+    year: '2026'
+  G24AjDUAAAAJ:isC4tDSrTZIC:
+    citations: 0
+    title: 'How Ends Motivate Means: Unpacking How Motivated Reasoning Shapes Legitimacy Judgments Of Automated Travel Authorisation Systems'
     year: '2026'
   G24AjDUAAAAJ:j3f4tGmQtD8C:
     citations: 1
